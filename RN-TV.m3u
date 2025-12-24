@@ -1,0 +1,24 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="1tv.ru" tvg-name="Первый канал" tvg-logo="https://toplogos.ru/images/thumbs/preview-logo-perviy-kanal.jpg" group-title="Федеральные",Первый канал
+http://192.168.1.10/streams/media/pervyy-kanal-hd_1920x1080/index.m3u8
+
+#EXTINF:-1 tvg-id="russia1.ru" tvg-name="Россия 1" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/a/a2/ROSSIYA-1_logo.png/320px-ROSSIYA-1_logo.png" group-title="Федеральные",Россия 1
+http://192.168.1.10/streams/media/rossiya-1-hd_1920x1080/index.m3u8
+
+#EXTINF:-1 tvg-id="matchtv.ru" tvg-name="Матч ТВ" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/7/71/Match_TV_logo_2015.png/320px-Match_TV_logo_2015.png" group-title="Спорт",Матч ТВ
+http://192.168.1.10/streams/media/match-hd_1920x1080/index.m3u8
+
+#EXTINF:-1 tvg-id="ntv.ru" tvg-name="НТВ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/NTV_logo.svg/320px-NTV_logo.svg.png" group-title="Федеральные",НТВ
+http://192.168.1.10/streams/media/ntv-hd_1920x1080/index.m3u8
+
+#EXTINF:-1 tvg-id="5tv.ru" tvg-name="Пятый канал" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/thumb/e/e9/5channel_logo.png/320px-5channel_logo.png" group-title="Федеральные",Пятый канал
+http://192.168.1.10/streams/media/pyatyy-kanal_1920x1080/index.m3u8
+
+#EXTINF:-1 tvg-id="tvzvezda.ru" tvg-name="Звезда" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Zvezda_Channel_logo.svg/320px-Zvezda_Channel_logo.svg.png" group-title="Патриотические",Звезда
+http://192.168.1.10/streams/media/zvezda_1920x1080/index.m3u8
+
+#EXTINF:-1 tvg-id="tnt.ru" tvg-name="ТНТ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/TNT_logo_2021.svg/320px-TNT_logo_2021.svg.png" group-title="Развлечения",ТНТ
+http://192.168.1.10/streams/media/tnt-hd_1920x1080/index.m3u8
+
+#EXTINF:-1 tvg-id="subbota.ru" tvg-name="Суббота" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Subbota_logo_2019.svg/320px-Subbota_logo_2019.svg.png" group-title="Развлечения",Суббота!
+http://192.168.1.10/streams/media/subbota_1920x1080/index.m3u8
